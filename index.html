@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Escolar</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="tarjeta">
+        <div class="icono" aria-hidden="true">🎓</div>
+        <h1>Portal Escolar</h1>
+        <p class="subtitulo">Inicia sesión con tu correo institucional</p>
+
+        <form id="formLogin">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" placeholder="nombre@ceti.mx" autocomplete="username" required>
+
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" placeholder="Tu contraseña" autocomplete="current-password" required>
+
+            <button type="submit" id="btnEntrar">Entrar</button>
+        </form>
+
+        <p id="mensaje" class="mensaje" role="alert"></p>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

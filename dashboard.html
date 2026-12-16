@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Escolar</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Permanece oculto hasta que la API confirme la sesión -->
+    <main class="tarjeta" id="panel" hidden>
+        <div class="icono" aria-hidden="true">📚</div>
+        <h1>Hola, <span id="nombre"></span></h1>
+        <p class="subtitulo">Te damos la bienvenida al Portal Escolar</p>
+
+        <dl class="datos">
+            <dt>Tipo de usuario</dt>
+            <dd id="rol"></dd>
+            <dt>Correo</dt>
+            <dd id="correo"></dd>
+            <dt id="etiquetaRegistro">Registro</dt>
+            <dd id="registro"></dd>
+        </dl>
+
+        <button type="button" id="btnSalir">Cerrar sesión</button>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
